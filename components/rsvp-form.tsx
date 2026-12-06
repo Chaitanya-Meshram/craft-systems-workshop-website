@@ -85,29 +85,32 @@ export function RsvpForm() {
         aria-describedby={state.errors?.ticketType ? 'ticket-error' : undefined}
       >
         <legend className="pb-2 text-sm font-medium">Ticket Type</legend>
-        <div className="grid grid-cols-2 gap-3">
-          {[
-            { value: 'in-person', label: 'In-Person', hint: event.venue },
-            { value: 'virtual', label: 'Virtual', hint: event.online },
-          ].map((option) => (
-            <label
-              key={option.value}
-              className="flex cursor-pointer flex-col gap-1 rounded-md border border-input p-4 transition-colors hover:border-primary has-[:checked]:border-primary has-[:checked]:bg-secondary has-[:focus-visible]:outline-2 has-[:focus-visible]:outline-ring"
-            >
-              <span className="flex items-center gap-2">
-                <input
-                  type="radio"
-                  name="ticketType"
-                  value={option.value}
-                  required
-                  className="size-4 accent-primary"
-                />
-                <span className="font-heading font-semibold">{option.label}</span>
-              </span>
-              <span className="pl-6 text-sm text-muted-foreground">{option.hint}</span>
-            </label>
-          ))}
-        </div>
+  <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
+  {[
+  { value: 'in-person', label: 'In-Person', hint: event.venue },
+  { value: 'virtual', label: 'Virtual', hint: event.online },
+  ].map((option) => (
+  <label
+  key={option.value}
+  className="flex cursor-pointer items-center gap-3 rounded-md border border-input px-4 py-3 transition-colors hover:border-primary has-[:checked]:border-primary has-[:checked]:bg-secondary has-[:focus-visible]:outline-2 has-[:focus-visible]:outline-ring"
+  >
+  <input
+  type="radio"
+  name="ticketType"
+  value={option.value}
+  required
+  aria-describedby={`ticket-${option.value}-hint`}
+  className="size-4 shrink-0 accent-primary"
+  />
+  <span className="flex min-w-0 flex-col">
+  <span className="font-heading font-semibold leading-snug">{option.label}</span>
+  <span id={`ticket-${option.value}-hint`} className="text-sm leading-snug text-muted-foreground">
+  {option.hint}
+  </span>
+  </span>
+  </label>
+  ))}
+  </div>
         <FieldError id="ticket-error" message={state.errors?.ticketType} />
       </fieldset>
 

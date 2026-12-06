@@ -12,7 +12,7 @@ export function SiteHeader() {
             <span className="size-2 rounded-sm bg-primary/40" />
             <span className="size-2 rounded-sm bg-primary" />
           </span>
-          Craft Systems at Scale
+          <span className="whitespace-nowrap max-[379px]:sr-only">Craft Systems at Scale</span>
         </a>
         <nav aria-label="Primary" className="flex items-center gap-6">
           <ul className="hidden items-center gap-6 text-sm text-muted-foreground md:flex">
