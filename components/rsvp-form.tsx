@@ -55,6 +55,7 @@ export function RsvpForm() {
           name="fullName"
           type="text"
           autoComplete="name"
+          defaultValue={state.values?.fullName}
           required
           aria-invalid={Boolean(state.errors?.fullName)}
           aria-describedby={state.errors?.fullName ? 'fullName-error' : undefined}
@@ -72,6 +73,7 @@ export function RsvpForm() {
           name="email"
           type="email"
           autoComplete="email"
+          defaultValue={state.values?.email}
           required
           aria-invalid={Boolean(state.errors?.email)}
           aria-describedby={state.errors?.email ? 'email-error' : undefined}
@@ -98,6 +100,7 @@ export function RsvpForm() {
   type="radio"
   name="ticketType"
   value={option.value}
+  defaultChecked={state.values?.ticketType === option.value}
   required
   aria-describedby={`ticket-${option.value}-hint`}
   className="size-4 shrink-0 accent-primary"
@@ -119,7 +122,13 @@ export function RsvpForm() {
           Dietary / Accessibility Notes{' '}
           <span className="font-normal text-muted-foreground">(optional)</span>
         </label>
-        <textarea id="notes" name="notes" rows={3} className={inputClass} />
+        <textarea
+          id="notes"
+          name="notes"
+          rows={3}
+          defaultValue={state.values?.notes}
+          className={inputClass}
+        />
       </div>
 
       {state.status === 'error' && state.message ? (

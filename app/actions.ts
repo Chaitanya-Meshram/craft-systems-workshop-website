@@ -6,6 +6,7 @@ export type RsvpState = {
   errors?: Partial<Record<'fullName' | 'email' | 'ticketType', string>>
   name?: string
   ticketType?: string
+  values?: { fullName: string; email: string; ticketType: string; notes: string }
 }
 
 const EMAIL_PATTERN = /^[^\s@]+@[^\s@]+\.[^\s@]+$/
@@ -26,10 +27,13 @@ export async function submitRsvp(
     errors.ticketType = 'Please choose a ticket type.'
 
   if (Object.keys(errors).length > 0) {
-    return { status: 'error', message: 'Please fix the highlighted fields.', errors }
+    return {
+      status: 'error',
+      message: 'Please fix the highlighted fields.',
+      errors,
+      values: { fullName, email, ticketType, notes },
+    }
   }
-
-  void notes
 
   return {
     status: 'success',
