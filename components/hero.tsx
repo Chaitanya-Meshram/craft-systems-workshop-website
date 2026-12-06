@@ -13,14 +13,12 @@ export function Hero() {
     <section id="top" aria-labelledby="event-title" className="border-b border-border">
       <div className="mx-auto grid max-w-6xl gap-12 px-5 py-16 md:py-24 lg:grid-cols-12">
         <div className="flex flex-col gap-6 lg:col-span-7">
-          <p className="font-heading text-sm font-medium uppercase tracking-widest text-primary">
-            Hands-On Design Workshop
-          </p>
           <h1
             id="event-title"
-            className="font-heading text-5xl font-semibold leading-none tracking-tight text-balance md:text-7xl"
+            className="font-heading text-4xl font-semibold leading-tight tracking-tight text-balance md:text-6xl"
           >
-            Craft Systems <span className="text-primary">at Scale</span>
+            Craft Systems at Scale:{' '}
+            <span className="text-primary">A Hands-On Design Workshop</span>
           </h1>
           <p className="max-w-xl text-lg leading-relaxed text-muted-foreground text-pretty">
             {event.audience}

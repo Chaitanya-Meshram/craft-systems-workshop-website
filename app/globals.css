@@ -32,7 +32,7 @@
   --radius-2xl: calc(var(--radius) * 1.8);
 }
 
-/* Palette: cobalt #2563EB, ink #0F172A, slate #64748B, cobalt tint #EFF4FF, white */
+  /* Palette: emerald #059669, ink #0F172A, slate #64748B, emerald tint #ECFDF5, white */
 :root {
   color-scheme: light;
   --background: #ffffff;
@@ -41,18 +41,18 @@
   --card-foreground: #0f172a;
   --popover: #ffffff;
   --popover-foreground: #0f172a;
-  --primary: #2563eb;
+  --primary: #059669;
   --primary-foreground: #ffffff;
-  --secondary: #eff4ff;
+  --secondary: #ecfdf5;
   --secondary-foreground: #0f172a;
-  --muted: #eff4ff;
+  --muted: #ecfdf5;
   --muted-foreground: #64748b;
-  --accent: #eff4ff;
-  --accent-foreground: #2563eb;
+  --accent: #ecfdf5;
+  --accent-foreground: #059669;
   --destructive: #b91c1c;
-  --border: #dbe3f0;
+  --border: #d5e6df;
   --input: #cbd5e1;
-  --ring: #2563eb;
+  --ring: #059669;
   --radius: 0.5rem;
 }
 
