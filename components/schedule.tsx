@@ -20,7 +20,7 @@ export function Schedule() {
           {schedule.map((item) => (
             <li
               key={item.time}
-              className="group grid grid-cols-[5.5rem_1fr] gap-4 border-t border-border py-6 last:border-b md:grid-cols-[8rem_1fr] md:gap-8"
+              className="group grid grid-cols-1 gap-2 border-t border-border py-6 last:border-b md:grid-cols-[8rem_1fr] md:gap-8"
             >
               <time className="font-heading text-sm font-medium tabular-nums text-primary md:text-base">
                 {item.time}

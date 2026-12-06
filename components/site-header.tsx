@@ -4,9 +4,9 @@ export function SiteHeader() {
       <div className="mx-auto flex max-w-6xl items-center justify-between gap-4 px-5 py-4">
         <a
           href="#top"
-          className="flex items-center gap-2 font-heading text-sm font-semibold tracking-tight"
+          className="flex min-w-0 items-center gap-2 font-heading text-sm font-semibold tracking-tight"
         >
-          <span aria-hidden="true" className="grid grid-cols-2 gap-0.5">
+          <span aria-hidden="true" className="grid shrink-0 grid-cols-2 gap-0.5">
             <span className="size-2 rounded-sm bg-primary" />
             <span className="size-2 rounded-sm bg-primary/40" />
             <span className="size-2 rounded-sm bg-primary/40" />
@@ -29,7 +29,7 @@ export function SiteHeader() {
           </ul>
           <a
             href="#rsvp"
-            className="rounded-md bg-primary px-4 py-2 text-sm font-medium text-primary-foreground transition-colors hover:bg-primary/90 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring"
+            className="shrink-0 whitespace-nowrap rounded-md bg-primary px-3 py-2 text-sm sm:px-4 font-medium text-primary-foreground transition-colors hover:bg-primary/90 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring"
           >
             Reserve Your Seat
           </a>
